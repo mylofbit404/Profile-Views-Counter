@@ -1,0 +1,30 @@
+{
+  "name": "ghpvc-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted GitHub profile views counter with a badge generator, live counts, and exact SVG rendering.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "fonts:build": "node scripts/build-font-metrics.mjs",
+    "check:badge": "tsx scripts/verify-badge.ts"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "react": "19.1.10",
+    "react-dom": "19.1.10"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
